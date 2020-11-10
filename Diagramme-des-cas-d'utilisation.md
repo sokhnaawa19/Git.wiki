@@ -1,1 +1,1 @@
-![](C:\Users\HP\Desktop\Diag_bibli)
+![](https://mail.google.com/mail/u/0/#sent?projector=1)
